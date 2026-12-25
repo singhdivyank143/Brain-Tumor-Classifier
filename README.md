@@ -3,6 +3,9 @@ Classifies brain MRI images as glioma, meningioma, pituitary tumour or no tumour
 
 Status: in progress. Learning project only, not for medical diagnosis.
 
+## Demo
+![App screenshot](demo.png)
+
 ## Data
 [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) from Kaggle. 171 exact duplicate training images were removed.
 
