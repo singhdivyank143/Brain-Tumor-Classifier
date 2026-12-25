@@ -24,4 +24,5 @@ EfficientNetB0 transfer learning with fine-tuning, compared against a baseline C
 - Glioma recall is only 70%.
 - Grad-CAM shows the model sometimes focuses away from the expected region.
 - One public dataset, no patient-level split check, only exact duplicates removed.
+- Some tumour scans are predicted as "no tumour", including 25 of 400 gliomas.
 - Not clinically validated.
